@@ -1,3 +1,6 @@
 Una linea de texto
 Dos lineas de texto
+---------------------
+Tres lineas mas
+Cuatro lineas mas
 
